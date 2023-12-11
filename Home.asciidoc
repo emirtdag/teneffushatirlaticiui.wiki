@@ -1,0 +1,5 @@
+Welcome to the Teneffus Hatirlatici UI's wiki!
+
+The logic of the app is actually very simple. First you download and install the latest version. Then you need to open it. After that, the program will automatically start every time the computer is turned on. If you don't see the program running between 8 am and 1 pm during the week and between 9 am and 2 pm on weekends, don't worry. 
+
+You can adjust the settings of the background application from the system tray.
